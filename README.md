@@ -32,11 +32,11 @@ Focado na construção de sistemas robustos, escaláveis e seguros. Aplico princ
 
 **Principais**
 
-<img src="https://skillicons.dev/icons?i=ts,java,bash,postgres&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=ts,java,postgres&theme=dark&perline=8"/>
 
 **Secundárias**
 
-<img src="https://skillicons.dev/icons?i=cpp,c&theme=dark&perline=8"/> <img src="https://img.shields.io/badge/Assembly-1a1a2e?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=cpp,c,bash&theme=dark&perline=8"/> <img src="https://img.shields.io/badge/Assembly-1a1a2e?style=for-the-badge"/>
 
 **Cloud**
 
