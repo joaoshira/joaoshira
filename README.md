@@ -34,7 +34,7 @@ Sou apaixonado por tecnologia, programação e inovação. Meu objetivo é evolu
 
 **Principais**
 
-<img src="https://skillicons.dev/icons?i=ts,js,java,go,bash,postgres&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=ts,java,bash,postgres&theme=dark&perline=8"/>
 
 **Secundárias**
 
@@ -42,12 +42,7 @@ Sou apaixonado por tecnologia, programação e inovação. Meu objetivo é evolu
 
 **Cloud**
 
-<img src="https://skillicons.dev/icons?i=linux,redhat,docker,vercel,aws,firebase,git,github,debian,arch,windows&theme=dark&perline=8"/>
-
-**Inteligencia Artificial**
-
-<img src="https://img.shields.io/badge/Claude-1a1a2e?style=for-the-badge"/> <img src="https://img.shields.io/badge/Codex-1a1a2e?style=for-the-badge"/> <img src="https://img.shields.io/badge/ChatGPT-1a1a2e?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Claude Code AI-1a1a2e?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=linux,redhat,docker,aws,firebase,git,github&theme=dark&perline=8"/>
 
 ---
 
