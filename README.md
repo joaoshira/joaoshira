@@ -1,11 +1,11 @@
-<img width="100%" src="banner.png" alt="Joao-shira"/>
+<!-- <img width="100%" src="banner.png" alt="Joao-shira"/> -->
 
-# João Shira
+# João S.
 
 Programador Web Full Stack, Engenheiro de Software e Cybersecurity.
 Minas Gerais, Brasil. Remoto.
 
-Objetivo: trabalhar no Itaú.
+Objetivo: trabalhar no **Itaú**.
 
 
 <a href="https://www.itau.com.br/" target="_blank">
@@ -24,9 +24,7 @@ Objetivo: trabalhar no Itaú.
 
 ## Sobre
 
-Sou **Desenvolvedor Web Full Stack** e atuo há quase 2 anos na criação de sites, aplicações e projetos pessoais. Também me dedico à **Engenharia de Software**, área pela qual tenho grande interesse e na qual venho desenvolvendo meus conhecimentos há aproximadamente 2 anos.
-Atualmente, estou expandindo minhas habilidades em **Cybersecurity**, uma área desafiadora que desperta minha curiosidade e vontade de aprender.
-Sou apaixonado por tecnologia, programação e inovação. Meu objetivo é evoluir constantemente como profissional, realizar o sonho de trabalhar no **Itaú** e, futuramente, **fundar minha própria startup**, transformando ideias em soluções que façam a diferença.
+Focado na construção de sistemas robustos, escaláveis e seguros. Aplico princípios de Código Limpo (Clean Code) e Arquitetura Limpa (Clean Architecture) para estruturar backends resilientes, modelar bancos de dados eficientes e garantir a integridade das aplicações desde a concepção até a infraestrutura. Backend - Engenheiro Software - CyberSecurity
 
 ---
 
@@ -51,7 +49,7 @@ Sou apaixonado por tecnologia, programação e inovação. Meu objetivo é evolu
 | Curso | Status |
 |---|---|
 | PostgreSQL | Certificado |
-| Web Full Stack | Conclusão 11/2026 |
+| Backend | Conclusão 12/2026 |
 | Engenharia de Software | Conclusão 12/2026 |
 | Cybersecurity | Conclusão 05/2027 |
 
@@ -60,14 +58,14 @@ Sou apaixonado por tecnologia, programação e inovação. Meu objetivo é evolu
 | Idioma | Nível |
 |---|---|
 | Português | Nativo |
-| Espanhol | Intermediário |
-| Inglês | Básico, em evolução |
+| Espanhol | B2 |
+| Inglês | A2|
 
 ---
 
 ## Palavras-chave
 
-`TypeScript` `JavaScript Avançado` `PostgreSQL` `Java` `Go` `Shell` `Bash` `C` `C++` `Assembly` `Git` `GitHub` `GitLab` `Docker` `Vercel` `Hostinger` `AWS` `Linux` `Red Hat Enterprise Linux` `Debian Stable` `Cybersecurity` `Engenharia de Software` 
+`TypeScript`  `PostgreSQL` `Java` `Bash` `C` `C++` `Assembly` `Git` `GitHub` `GitLab` `Docker` `AWS` `Linux` `Red Hat` `Cybersecurity` `Engenharia de Software` `Backend`  
 
 ---
 
