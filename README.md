@@ -1,6 +1,6 @@
 <!-- <img width="100%" src="banner.png" alt="Joao-shira"/> -->
 
-# João S.
+# João S
 
 Programador Web Full Stack, Engenheiro de Software e Cybersecurity.
 Minas Gerais, Brasil. Remoto.
