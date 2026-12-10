@@ -44,7 +44,7 @@ Focado na construção de sistemas robustos, escaláveis e seguros. Aplico princ
 
 **Banco de dados | Script**
 
-<img src="https://skillicons.dev/icons?i=bash,postgres&theme=dark&perline=8"/>
+<img src="https://skillicons.dev/icons?i=postgres,bash&theme=dark&perline=8"/>
 
 ---
 
